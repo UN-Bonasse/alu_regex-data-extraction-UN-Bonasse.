@@ -1,0 +1,17 @@
+{
+    "emails": [
+        "john.doe@gmail.com",
+        "support@mycompany.co.uk"
+    ],
+    "urls": [
+        "http://blog.example.org/news",
+        "https://www.mycompany.com/products?id=120"
+    ],
+    "phone_numbers": [
+        "123-555-9876"
+    ],
+    "credit_cards": [
+        "**** **** **** 012 ",
+        "**** **** **** 098-"
+    ]
+}

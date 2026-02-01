@@ -1,0 +1,29 @@
+Hello Support Team,
+
+My name is John Doe.
+
+You can contact me through the following emails:
+john.doe@gmail.com
+support@mycompany.co.uk
+
+Our main website is:
+https://www.mycompany.com/products?id=120
+Backup website:
+http://blog.example.org/news
+
+For urgent matters, please call:
+(123) 456-7890
+123-555-9876
+
+Payment was made using these cards:
+1234 5678 9012 3456
+9876-5432-1098-7654
+
+Some invalid or dangerous data:
+wrong@email
+admin@@hack.com
+<script>alert('attack')</script>
+DROP TABLE users;
+
+Best regards,
+John
